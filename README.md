@@ -3,12 +3,17 @@ Natural Language Querying + Role-Based Access + Offline Semantic Engine
 
 This project implements an AI-driven natural language query system that allows Dumroo Admin Panel users to query student data using simple English. The system:
 
-✅ Understands ANY natural question
-✅ Fetches results from a structured CSV dataset
-✅ Enforces admin access scope (grade, class, region)
-✅ Implements semantic meaning detection using embeddings
-✅ Works completely offline (no OpenAI API required)
-✅ Provides both CLI and Streamlit UI interfaces
+1. Understands ANY natural question
+
+2. Fetches results from a structured CSV dataset
+
+3. Enforces admin access scope (grade, class, region)
+
+4. Implements semantic meaning detection using embeddings
+
+5. Works completely offline (no OpenAI API required)
+
+6. Provides both CLI and Streamlit UI interfaces
 
 This assignment meets all requirements of the Dumroo.ai AI Developer Task.
 
