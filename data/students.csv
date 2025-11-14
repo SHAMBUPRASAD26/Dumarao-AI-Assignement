@@ -1,0 +1,11 @@
+student_id,name,grade,class_section,region,homework_submitted,last_activity_date,quiz_date,quiz_score
+1,Asha Kumar,8,A,North,False,2025-11-03,2025-11-10,78
+2,Rahul Singh,8,A,North,True,2025-11-11,2025-11-12,85
+3,Priya Reddy,7,B,South,True,2025-11-09,2025-11-20,92
+4,Manish Patel,8,B,North,False,2025-11-07,2025-11-15,60
+5,Sunita Das,9,A,East,True,2025-11-12,2025-11-18,88
+6,Arjun Verma,8,A,North,True,2025-11-12,2025-11-19,73
+7,Neha Sharma,8,A,North,False,2025-11-05,2025-11-16,55
+8,Vikram Rao,7,A,South,True,2025-11-02,2025-11-11,80
+9,Kavita Joshi,8,B,North,True,2025-11-10,2025-11-14,90
+10,Ramesh Iyer,8,A,North,False,2025-10-31,2025-11-05,45
